@@ -48,9 +48,6 @@ If the browser shows "Failed to fetch", the page is probably being opened somewh
 
 The Listen button uses the voices installed on your device or browser, so a language only speaks if a voice for it exists. Chrome usually includes online voices. On other systems you can add voices in the speech or language settings.
 
-## Live demo (optional)
-
-To host it for free, rename `translator.html` to `index.html`, then go to **Settings → Pages** in your repository, choose the `main` branch, and save. GitHub gives you a public link.
 
 ## Tech stack
 
